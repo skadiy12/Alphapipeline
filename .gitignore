@@ -1,0 +1,17 @@
+# Virtual environment (each person creates their own)
+.venv/
+
+# Python cache files (auto-generated, not source code)
+__pycache__/
+*.pyc
+
+# Secrets: API keys must never be committed
+.env
+.streamlit/secrets.toml
+
+# Large raw Kaggle download (too big for GitHub; prepare_data.py makes data/reviews.csv from it)
+data/raw/
+
+# OS / editor clutter
+.DS_Store
+.pytest_cache/
