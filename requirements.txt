@@ -1,0 +1,12 @@
+# Web dashboard framework
+streamlit>=1.40
+# Data loading and cleaning
+pandas>=2.2
+# Interactive charts
+plotly>=5.24
+# Rule-based sentiment scoring (no training needed)
+vaderSentiment>=3.3.2
+# Optional: AI summaries of complaints (app still works without a key)
+anthropic>=0.40
+# Running the tests
+pytest>=8.0
